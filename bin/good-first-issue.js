@@ -7,6 +7,7 @@ const gfi = require('libgfi')
 
 const packageJSON = require('../package.json')
 const log = require('../lib/log')
+const pick = require('../lib/pick')
 const prompt = require('../lib/prompt')
 const projects = require('../data/projects.json')
 
@@ -41,7 +42,7 @@ cli
         return console.log(chalk.yellow(`\nNo Good First Issues were found for the GitHub organization, repo, or project ${chalk.white(input)}.\n`))
       }
 
-      const key = cmd.first ? 0 : Math.floor(Math.random() * Math.floor(issues.length - 1))
+      const key = pick(issues.length, cmd.first)
 
       // Call the log functionality, output the result to the console.
       const output = await log(issues[key], (input in projects) ? projects[input].name : project)
