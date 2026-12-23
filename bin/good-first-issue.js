@@ -54,7 +54,7 @@ cli
         process.exitCode = 0
       }
     } catch (err) {
-      console.error(err)
+      console.error(chalk.red(`\nError: Unable to fetch issues for "${input}".\nPlease check the project name or your network connection.\n`))
       process.exitCode = 1
     }
   })
