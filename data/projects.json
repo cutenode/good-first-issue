@@ -1,4 +1,9 @@
 {
+  "advanced-hybrid-rag": {
+    "name": "Advanced Hybrid RAG",
+    "q": "repo:ShashankS1011/advanced-hybrid-rag is:issue is:open label:\"good first issue\"",
+    "description": "Ask questions about your documents and get answers grounded in your files, with a web app and API for exploring them."
+  },
   "apollo": {
     "name": "Apollo",
     "q": "org:apollographql is:issue is:open label:\"good first issue\"",
