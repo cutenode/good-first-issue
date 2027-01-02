@@ -69,6 +69,11 @@
     "description": "Receive a good first issue from any eligible project",
     "q": "is:issue is:open label:\"good first issue\""
   },
+  "helfy": {
+    "name": "Helfy",
+    "q": "repo:yelgoo/Helfy is:issue is:open label:\"good first issue\" no:assignee",
+    "description": "A bilingual day planner and shopping checklist with local calendar export."
+  },
   "homebrew": {
     "name": "Homebrew",
     "q": "repo:Homebrew/brew is:issue is:open sort:updated-desc label:\"good first issue\"",
@@ -203,6 +208,11 @@
     "name": "Styled Components",
     "q": "repo:styled-components/styled-components is:issue is:open label:\"good first issue :octocat:\"",
     "description": "Visual primitives for the component age. Use the best bits of ES6 and CSS to style your apps without stress."
+  },
+  "trapguard": {
+    "name": "TrapGuard",
+    "q": "repo:yelgoo/TrapGuard is:issue is:open label:\"good first issue\" no:assignee",
+    "description": "A browser-based tabletop simulator for practicing incident response with fictional alerts."
   },
   "typescript": {
     "name": "TypeScript",
